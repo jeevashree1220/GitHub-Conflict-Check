@@ -4,3 +4,4 @@ def register(username, password):
 
 
 register("student1", "1234")
+print("Registration module updated by Developer C")
