@@ -2,8 +2,7 @@
 
 
 
-MLOPS \& DATAOPS Lab - Exercise 2
-
+MLOPS \& DATAOPS Lab - Exercise 2 - Developer B
 
 
 This repository demonstrates collaborative
